@@ -38,12 +38,13 @@ C:\Users\57314\OneDrive\Documentos\hospedaje-luz-viterbo-web\
 - Botón "Cómo llegar" con link a Google Maps
 - Botón "Reservar por WhatsApp" al 3117724631 (con mensaje prellenado)
 
-## ✅ PUBLICADO (19 de julio de 2026)
-- **Link final:** https://claude.ai/code/artifact/35aeb3d3-4910-493d-b079-ad780ac310b5
-- Página construida y publicada como Artifact según el diseño acordado (paleta ladrillo/verde/crema, Fraunces + Karla incrustadas, fachada como hero, afiche de habitaciones/baños en sección "Habitaciones y baños").
-- Verificada: dirección 1N-63, precios, botones de WhatsApp (con mensaje prellenado a 3117724631), Google Maps y llamada funcionando; imágenes y fuentes incrustadas cargan bien.
-- Copia de respaldo del HTML final: `hospedajeluzdeviterbo.html` en esta misma carpeta.
-- Para actualizar la página en el futuro: editar y volver a publicar pasando esa URL como artifact existente (mantiene el mismo link).
+## ✅ PUBLICADO (20 de julio de 2026) — GitHub Pages (link definitivo)
+- **Link final para compartir:** https://rogersuao-bit.github.io/hospedajeluzdeviterbo/
+- **Repositorio en GitHub:** https://github.com/rogersuao-bit/hospedajeluzdeviterbo (público, cuenta `rogersuao-bit`)
+- El sitio es el archivo `index.html` en la raíz del repo (antes se llamaba `hospedajeluzdeviterbo.html`), servido automáticamente por GitHub Pages desde la rama `master`.
+- Verificado en el link real ya publicado: título, textos (dirección 1N-63, precios, teléfono), imágenes y fuentes incrustadas cargan bien, y los botones de WhatsApp (mensaje prellenado a 3117724631), Google Maps y llamada apuntan correctamente.
+- **Para actualizar la página en el futuro:** editar `index.html` en esta carpeta, luego `git add`, `git commit` y `git push` — GitHub Pages reconstruye el sitio solo (tarda ~1 minuto) y el link no cambia.
+- También existe una versión igual publicada como Artifact de Claude: https://claude.ai/code/artifact/35aeb3d3-4910-493d-b079-ad780ac310b5 (privado por defecto; el de GitHub Pages es el que se está usando como link oficial).
 
 ## Estado del diseño (histórico — sesión anterior)
 - Se definió un concepto visual propio para la página (no genérico): paleta inspirada en los colores reales del edificio (ladrillo/terracota de la fachada, verde de las cortinas, crema de la pared blanqueada), tipografía **Fraunces** (títulos, con carácter) + **Karla** (texto), ambas descargadas de Google Fonts para incrustarlas en el HTML (sin depender de internet al compartir el link).
