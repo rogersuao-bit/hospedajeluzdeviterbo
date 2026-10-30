@@ -279,6 +279,20 @@ input:focus-visible {
   border-top: 1px solid var(--linea);
 }
 
+/* La sección de precios va en una franja de otro tono para que resalte */
+.seccion-banda {
+  background: var(--superficie);
+}
+
+.seccion-banda .reserva {
+  background: var(--muro);
+  box-shadow: none;
+}
+
+.seccion-banda + .seccion {
+  border-top: 0;
+}
+
 .ceja {
   margin-bottom: 10px;
   font-size: 13px;
@@ -323,8 +337,15 @@ input:focus-visible {
   border-left: 1px solid var(--linea);
 }
 
+/* Cada ícono va en una placa pequeña, como un aviso */
 .comodidades svg {
   flex: none;
+  box-sizing: content-box;
+  width: 22px;
+  height: 22px;
+  padding: 9px;
+  border-radius: 6px;
+  background: var(--azul-tenue);
   color: var(--azul);
 }
 
@@ -709,6 +730,19 @@ input:focus-visible {
 
 body {
   padding-bottom: 76px;
+}
+
+/* En celular la placa del ícono es más pequeña para dejar espacio al texto */
+@media (max-width: 599px) {
+  .comodidades li {
+    gap: 10px;
+  }
+
+  .comodidades svg {
+    width: 20px;
+    height: 20px;
+    padding: 6px;
+  }
 }
 
 /* ---------- Celulares pequeños ---------- */
